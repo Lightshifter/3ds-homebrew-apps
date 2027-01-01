@@ -30,6 +30,17 @@ The Lightshifter fork of the Wind Waker 3D port, with full stereoscopic 3D.
 
 [![Wind Waker 3D QR](https://raw.githubusercontent.com/Lightshifter/wind-waker-3d/bottom-ui-redesign/lightshifter/qr-fbi-cia.png)](https://github.com/Lightshifter/wind-waker-3d/releases/download/v1.0/WindWaker3D-Lightshifter-v1.0-USA.cia)
 
+## FireRed 3DS: Lightshifter 3D Fork
+
+Stereoscopic 3D, ADHD mode and hinge LED battle alerts for New Nintendo 3DS and New Nintendo 3DS XL. Based on FireRed 3DS v0.6.0. **Requires your own Pokémon FireRed (USA, Rev 1) ROM.**
+
+- Repository: [Lightshifter/Pokemon-FireRed-3DS](https://github.com/Lightshifter/Pokemon-FireRed-3DS)
+- Release: [FireRed 3DS: Lightshifter 3D Fork v1.0](https://github.com/Lightshifter/Pokemon-FireRed-3DS/releases/tag/v1.0)
+- Install the game data and the release's 3DSX first, following the repository README. Back up your save.
+- FBI QR code for the HOME Menu forwarder CIA only:
+
+[![FireRed 3DS forwarder QR](qr/firered-3d.png)](https://github.com/Lightshifter/Pokemon-FireRed-3DS/releases/download/v1.0/FireRed3DS-Forwarder.cia)
+
 ## Setup notes
 
 - HA Remote 3DS reads your own Home Assistant address and token from `sdmc:/3ds/ha-remote/config.txt`.
