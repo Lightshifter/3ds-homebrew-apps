@@ -19,6 +19,7 @@ Homebrew apps by **Lightshifter** for the New Nintendo 3DS. Each app has its own
 | Plex Remote 3DS | Control Plex playback from your 3DS | [Lightshifter/3ds-plex](https://github.com/Lightshifter/3ds-plex) | [![Plex Remote 3DS QR](qr/3ds-plex.png)](https://github.com/Lightshifter/3ds-plex/releases/download/v1.0/Lightshifter-Plex-Remote-3DS-v1.0.cia) |
 | 3DS HW Tester | Check your New 3DS hardware | [Lightshifter/3ds-hw-tester](https://github.com/Lightshifter/3ds-hw-tester) | [![3DS HW Tester QR](qr/3ds-hw-tester.png)](https://github.com/Lightshifter/3ds-hw-tester/releases/download/v1.0/Lightshifter-3DS-HW-Tester-v1.0.cia) |
 | Remote Mouse 3DS | Turn your 3DS into a trackpad | [Lightshifter/3ds-remote-mouse](https://github.com/Lightshifter/3ds-remote-mouse) | [![Remote Mouse 3DS QR](qr/3ds-remote-mouse.png)](https://github.com/Lightshifter/3ds-remote-mouse/releases/download/v1.0/Lightshifter-Remote-Mouse-3DS-v1.0.cia) |
+| Shutdown | Turn off your 3DS without the power button | [Lightshifter/3ds-shutdown](https://github.com/Lightshifter/3ds-shutdown) | [![Shutdown QR](qr/3ds-shutdown.png)](https://github.com/Lightshifter/3ds-shutdown/releases/download/v1.0/Shutdown.cia) |
 
 ## Wind Waker 3D
 
